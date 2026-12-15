@@ -1,8 +1,8 @@
 # The Double Atlas
 
 [![Bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![Rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/atomicbyte2-ai/double-atlas-spot-20261215-r2/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![Reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/atomicbyte2-ai/double-atlas-spot-20261215-r2/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![Rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/atomicbyte2-ai/double-atlas-spot-20261215/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![Reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/atomicbyte2-ai/double-atlas-spot-20261215/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 A spot-the-difference expedition. You are the cartographer of a twin atlas:
 every expedition plate was printed twice, and the second printing quietly
